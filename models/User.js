@@ -8,6 +8,7 @@ const userSchema = new mongoose.Schema({
   role:         { type: String, enum: ['user', 'superadmin'], default: 'user' },
   // Sera renseigné en Phase 2 (liaison User ↔ Player)
   playerId:     { type: mongoose.Schema.Types.ObjectId, ref: 'Player', default: null },
+  fcmTokens:    [{ token: { type: String }, updatedAt: { type: Date, default: Date.now } }],
   createdAt:    { type: Date, default: Date.now },
   updatedAt:    { type: Date, default: Date.now },
 });

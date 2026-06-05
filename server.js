@@ -54,6 +54,7 @@ app.use('/api/players', requireAuth, require('./routes/players'));
 app.use('/api/teams',   requireAuth, require('./routes/teams'));
 app.use('/api/battles', requireAuth, require('./routes/battles'));
 app.use('/api/users',   requireAuth, require('./routes/users'));
+app.use('/api/push',   require('./routes/push'));
 
 // Health check
 app.get('/api/health', (req, res) => {
