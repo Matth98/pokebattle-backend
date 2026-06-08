@@ -69,8 +69,8 @@ router.post('/send', requireAuth, async (req, res) => {
         notification: {
           title,
           body,
-          icon: '/icons/icon-192.png',
-          badge: '/icons/icon-192.png',
+          icon: '/app-icon.png',
+          badge: '/app-icon.png',
           ...(url ? { data: { url } } : {}),
         },
         fcmOptions: url ? { link: url } : undefined,
